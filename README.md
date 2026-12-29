@@ -46,6 +46,18 @@ pip install -r requirements.txt
 jupyter notebook analysis.ipynb
 ```
 
+## Interactive app
+
+`app.py` uses the same preprocessing and models (`model.py`) in a Streamlit app so you can inspect any of the 100 NASA test engines:
+
+- Pick a test engine (1 to 100), a model (Random Forest or Linear Regression), and the sensors to plot.
+- Check the recorded cycles, predicted and actual remaining cycles, prediction error, and wear status (Healthy, Monitor, or High Wear).
+- Compare the engine's sensor curves against the training fleet median, and see where it sits on the predicted vs true RUL scatter plot across all 100 test engines.
+
+```bash
+streamlit run app.py
+```
+
 ## Data
 
 NASA C-MAPSS jet engine simulated data, from the NASA Open Data Portal: https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data
